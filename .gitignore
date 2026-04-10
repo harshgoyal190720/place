@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+backend/uvicorn.log
+backend/uvicorn_runtime.log
+node_modules/
+backend/.venv/
+backend/__pycache__/
